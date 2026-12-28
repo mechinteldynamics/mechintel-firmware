@@ -33,7 +33,7 @@
           "family": "Betaflight",
           "version": "2026.12.2",
           "url": "https://github.com/mechinteldynamics/mechintel-firmware/releases/download/vajra-f4-betaflight-2026.12.2/betaflight_2026.12.2_STM32F405_VAJRAF4.hex",
-          "crc32": "0xBB798A2A",
+          "crc32": "0x98213F0B",
           "channel": "stable",
           "recommended": true,
           "date": "2026-12-28",
