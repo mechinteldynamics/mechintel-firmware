@@ -28,6 +28,17 @@
           "date": "2026-11-23",
           "notes": "Latest release for VAJRA F4 - To support the new design with MS25 flash chip",
           "notesUrl": "https://github.com/mechinteldynamics/mechintel-firmware/releases/tag/vajra-f4-inav-9.0.1"
+        },
+        {
+          "family": "Betaflight",
+          "version": "2026.12.2",
+          "url": "https://github.com/mechinteldynamics/mechintel-firmware/releases/download/vajra-f4-betaflight-2026.12.2/betaflight_2026.12.2_STM32F405_VAJRAF4.hex",
+          "crc32": "0xBB798A2A",
+          "channel": "stable",
+          "recommended": true,
+          "date": "2026-12-28",
+          "notes": "First Betaflight release for VAJRA F4 (Betaflight 2026.12.2 stable). BMI270, MAX7456 OSD, SPI flash blackbox, VBAT on PC2, ESP32-C3 MSP on UART3.",
+          "notesUrl": "https://github.com/mechinteldynamics/mechintel-firmware/releases/tag/vajra-f4-betaflight-2026.12.2"
         }
       ]
     }
